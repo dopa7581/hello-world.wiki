@@ -14,3 +14,4 @@ public class HelloWorld {
 
 }
 ```
+밑 화면이 보이지 않으면 window-> show view-> other -> git staging 검색 클릭/
